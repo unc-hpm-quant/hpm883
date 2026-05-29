@@ -1,0 +1,60 @@
+---
+title: "HPM 883: Advanced Quantitative Methods"
+subtitle: "PhD course · Health Policy & Management · UNC Gillings School of Global Public Health"
+page-layout: full
+toc: false
+---
+
+HPM 883 is the third course in the Health Policy & Management PhD quantitative methods sequence. It covers experimental design, double/debiased machine learning, heterogeneous treatment effects with causal forests, and policy learning — the methodological toolkit for moving research from *"does it work?"* to *"for whom?"* to *"what should we do?"*
+
+::: {.callout-note appearance="minimal" icon=false}
+Per-semester course sites below. Materials from prior semesters are password-protected — [email the instructor](mailto:sean.sylvia@unc.edu) for access.
+:::
+
+## Course sites by semester
+
+:::: {.grid}
+
+::: {.g-col-12 .g-col-md-4}
+
+### Spring 2027 [[ACTIVE]{.badge .bg-primary}]{style="font-size:0.7em; vertical-align:middle;"}
+
+Course in build. First class January 2027. Carries forward improvements from the Spring 2026 retrospective: locked problem-set data, redesigned PS-4 prompts, capstone-aware schedule.
+
+::: {.callout-note appearance="minimal" icon=false}
+Site opens when materials are ready (target: early January 2027).
+:::
+
+:::
+
+::: {.g-col-12 .g-col-md-4}
+
+### Spring 2026 [[ARCHIVE]{.badge .bg-secondary}]{style="font-size:0.7em; vertical-align:middle;"}
+
+Completed May 2026. 70% causal ML, 30% experimental design. Four problem sets, capstone project, jigsaw peer-teaching format.
+
+[Open archive →](https://spring-2026.hpm883.ssylvia.io){.btn .btn-outline-primary .btn-sm}
+
+:::
+
+::: {.g-col-12 .g-col-md-4}
+
+### Spring 2025 [[ARCHIVE]{.badge .bg-secondary}]{style="font-size:0.7em; vertical-align:middle;"}
+
+First teaching of the course. Establishes the experimental-design + causal-inference foundation that the Spring 2026 redesign built on.
+
+[Open archive →](https://spring-2025.hpm883.ssylvia.io){.btn .btn-outline-primary .btn-sm}
+
+:::
+
+::::
+
+## About
+
+**Instructor:** [Sean Sylvia](https://ssylvia.io) — [personal site](https://ssylvia.io) · [UNC Gillings profile](https://sph.unc.edu/adv_profile/sean-sylvia/). Department of Health Policy and Management, UNC Gillings School of Global Public Health.
+
+**Research group:** [DHEPLab](https://dhep.org) (Digital Health Economics & Policy Lab) — methods research on AI evaluation, value-based care, and behavioral economics in health.
+
+**Course org on GitHub:** [github.com/unc-hpm-quant](https://github.com/unc-hpm-quant) — per-semester repos for syllabus, slides, problem sets, and solutions.
+
+**Cross-campus interest:** PhD students from biostatistics, statistics, business, and computer science have audited this course. Email the instructor to discuss enrollment.

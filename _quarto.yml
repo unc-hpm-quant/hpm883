@@ -1,0 +1,46 @@
+project:
+  type: website
+  output-dir: _site
+
+format:
+  html:
+    theme:
+      light: [cosmo, style/hpm883.scss]
+      dark: [cosmo, style/hpm883-dark.scss]
+    mainfont: "Times New Roman"
+    toc: false
+    page-layout: full
+
+website:
+  title: "HPM 883"
+  description: "Advanced Quantitative Methods for Health Policy and Management — PhD course at UNC Gillings School of Global Public Health"
+  site-url: https://hpm883.ssylvia.io
+  repo-url: https://github.com/unc-hpm-quant/hpm883
+
+  navbar:
+    background: light
+    logo: images/HPM883-logo.png
+    logo-alt: "HPM 883 logo"
+    title: false
+    right:
+      - text: "Instructor"
+        menu:
+          - text: "ssylvia.io"
+            href: https://ssylvia.io
+          - text: "UNC Gillings profile"
+            href: https://sph.unc.edu/adv_profile/sean-sylvia/
+      - text: "DHEPLab"
+        href: https://dhep.org
+      - icon: github
+        href: https://github.com/unc-hpm-quant
+        aria-label: GitHub
+
+  page-footer:
+    left: |
+      HPM 883 · Advanced Quantitative Methods
+      Health Policy & Management · UNC Gillings School of Global Public Health
+    right: |
+      [ssylvia.io](https://ssylvia.io) ·
+      [UNC profile](https://sph.unc.edu/adv_profile/sean-sylvia/) ·
+      [DHEPLab](https://dhep.org) ·
+      [GitHub](https://github.com/unc-hpm-quant)
